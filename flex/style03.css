@@ -1,0 +1,82 @@
+  *{padding: 0; margin: 0;}
+      a{text-decoration: none; color: black}
+      li{list-style: none;}
+
+      .wrap { 
+            width: 600px;
+            height: 300px;
+            border: 1px solid red;
+       }
+       
+       .top {
+       width: 600px;
+       height: 100px;
+       border: 1px solid blue;
+       display: flex;
+      }
+      
+      .top .tleft {
+        width: 300px;
+        height: 100px;
+        background-color: antiquewhite;
+        
+      }
+
+    .top .tright {
+     
+        width: 300px;
+        height: 50px;
+        background-color: red;
+        
+      }
+      .bbb {
+    width: 300px;
+ margin-top: 50px;
+        height: 50px;
+        
+      background-color: blue;
+      }
+
+      .mid {
+      width: 600px;
+      height: 100px;
+      border: 1px solid red;
+      display: flex;
+      }
+
+      .mid .mleft {
+   width: 300px;
+   height: 100px;
+      border: 1px solid blue;
+    
+    }
+    .ccc {
+
+      width: 150px;
+        height: 100px;
+         border: 1px solid blue;
+    
+      }
+      .ddd {
+       width: 300px;
+        height: 50px;
+          border: 1px solid blue;
+      }
+      
+      .bottom {
+      display: flex;
+        justify-content: space-between;
+      }
+
+      .bottom>div{
+       width: 150px;
+       height: 100px;
+       border: 1px solid red;
+       
+       
+      }
+
+      .bcenter {
+       
+     justify-content: center;
+      }

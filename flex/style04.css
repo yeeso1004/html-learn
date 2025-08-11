@@ -1,0 +1,35 @@
+  *{padding: 0; margin: 0;}
+      a{text-decoration: none; color: black}
+      li{list-style: none;}
+
+      body {
+        background-color: #fafafa;
+        display: flex;   
+        justify-content: center;    
+    }
+
+    ul {
+     
+      padding: 30px;
+      background-color: #fff;
+    border-radius: 29px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 01);
+      
+    }
+
+    ul {
+     display: flex;
+     justify-content: center;
+    
+    }
+
+ul li {
+   padding: 0 20px;
+ 
+
+}
+
+    ul li a {
+      
+        font-size: 25px;
+    }
