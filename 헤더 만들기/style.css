@@ -3,6 +3,7 @@ a{color: #fff; text-decoration: none;}
 li{list-style: none;}
 
 nav {
+    width: 1200px;
     background-color: navy;
     padding: 8px 12px;
     display: flex;
